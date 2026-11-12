@@ -14,7 +14,7 @@ const rows = [
 const links = [
   { label: "Email",           value: "subhankar.shukla04@gmail.com",                    href: "mailto:subhankar.shukla04@gmail.com" },
   { label: "GitHub",          value: "github.com/subhankarshukla04",                    href: "https://github.com/subhankarshukla04" },
-  { label: "Portfolio",       value: "subhankarshukla.vercel.app",                      href: "https://subhankarshukla.vercel.app" },
+  { label: "Portfolio",       value: "subhankarshukla.com",                      href: "https://subhankarshukla.com" },
   { label: "AXIOM",           value: "axiom-valuation.vercel.app",                      href: "https://axiom-valuation.vercel.app" },
   { label: "Wego Digest",     value: "wego-digest-site.vercel.app",                     href: "https://wego-digest-site.vercel.app" },
   { label: "Moodroom source", value: "github.com/subhankarshukla04/spotify-moodroom",   href: "https://github.com/subhankarshukla04/spotify-moodroom" },

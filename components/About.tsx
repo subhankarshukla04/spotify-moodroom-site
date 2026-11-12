@@ -19,7 +19,7 @@ export default function About() {
         <div className="grid sm:grid-cols-2 gap-x-8 gap-y-4 mb-12">
           <Link label="Email" value="subhankar.shukla04@gmail.com" href="mailto:subhankar.shukla04@gmail.com" />
           <Link label="GitHub" value="github.com/subhankarshukla04" href="https://github.com/subhankarshukla04" />
-          <Link label="Portfolio" value="subhankarshukla.vercel.app" href="https://subhankarshukla.vercel.app" />
+          <Link label="Portfolio" value="subhankarshukla.com" href="https://subhankarshukla.com" />
           <Link label="AXIOM" value="axiom-valuation.vercel.app" href="https://axiom-valuation.vercel.app" />
           <Link label="Wego Digest" value="wego-digest-site.vercel.app" href="https://wego-digest-site.vercel.app" />
           <Link label="Moodroom source" value="github.com/subhankarshukla04/spotify-moodroom" href="https://github.com/subhankarshukla04/spotify-moodroom" />
