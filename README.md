@@ -1,20 +1,22 @@
-# spotify-moodroom-site
+# Spotify Moodroom site
 
-Portfolio site for [spotify-moodroom](https://github.com/subhankarshukla04/spotify-moodroom) — a personal mood-based Spotify auto-queue.
+The page that shows off [Spotify Moodroom](https://github.com/subhankarshukla04/spotify-moodroom), my app that queues songs for a mood in one click. This repo is only the page. The app itself is in the other one.
 
-Built with Next.js 14 + Tailwind + Fraunces/Inter/JetBrains Mono. Deploys to Vercel.
+It's built with Next.js 14 and Tailwind, and it runs on Vercel.
 
-## Develop
+## Run it
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Add the walkthrough video
+Then open http://localhost:3000.
 
-Drop the recorded walkthrough at `public/walkthrough.mp4`, then replace the placeholder block in `components/Walkthrough.tsx` with:
+## Still to do
+
+The walkthrough video isn't recorded yet, so the page shows a placeholder. When it's ready, save it as `public/walkthrough.mp4` and put this in `components/Walkthrough.tsx` where the placeholder is:
 
 ```tsx
-<video src="/walkthrough.mp4" controls poster="/walkthrough-poster.jpg" className="w-full aspect-video" />
+<video src="/walkthrough.mp4" controls className="w-full aspect-video" />
 ```
